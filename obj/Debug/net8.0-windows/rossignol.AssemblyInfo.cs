@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("rossignol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+167daa793f9ea2ea4a7189e3b496227d121b6e9b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff26eeda7c55fb8e0ebcdbab042c56bb12ae6106")]
 [assembly: System.Reflection.AssemblyProductAttribute("rossignol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("rossignol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
